@@ -1,0 +1,669 @@
+{
+  "config": {
+    "vault_path": "./test_vault",
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "max_topics": 5,
+    "timestamp": "2026-01-02T21:55:55.821111"
+  },
+  "summary": {
+    "total_documents": 80,
+    "topics_discovered": 4,
+    "outlier_documents": 10
+  },
+  "topics": [
+    {
+      "id": 0,
+      "name": "Topic 0",
+      "description": "",
+      "count": 12,
+      "keywords": [
+        "lineal regresión",
+        "regresión lineal",
+        "lineal modela",
+        "complejos regresión",
+        "regresión",
+        "lineal",
+        "relación variables",
+        "variables mx",
+        "algoritmos más",
+        "muchos algoritmos"
+      ],
+      "representative_docs": [
+        "Regresión lineal\nLa regresión lineal modela la relación entre variables:\ny = mx + b\nSe minimiza el error cuadrático medio para encontrar los mejores parámetros.\nEs la base de muchos algoritmos más complejos.",
+        "Regresión lineal\nLa regresión lineal modela la relación entre variables:\ny = mx + b\nSe minimiza el error cuadrático medio para encontrar los mejores parámetros.\nEs la base de muchos algoritmos más complejos.",
+        "Regresión lineal\nLa regresión lineal modela la relación entre variables:\ny = mx + b\nSe minimiza el error cuadrático medio para encontrar los mejores parámetros.\nEs la base de muchos algoritmos más complejos."
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Topic 1",
+      "description": "",
+      "count": 15,
+      "keywords": [
+        "objetos python",
+        "clases objetos",
+        "objetos programación",
+        "objetos instancias",
+        "clases atributos",
+        "atributos métodos",
+        "objetos",
+        "funciones python",
+        "python funciones",
+        "orientada objetos"
+      ],
+      "representative_docs": [
+        "Clases y objetos\nLa programación orientada a objetos en Python usa clases:\n\nLos objetos son instancias de clases con atributos y métodos.\n\nRelacionado: Machine Learning",
+        "Clases y objetos\nLa programación orientada a objetos en Python usa clases:\n\nLos objetos son instancias de clases con atributos y métodos.\n\nTags: #programacion",
+        "Clases y objetos\nLa programación orientada a objetos en Python usa clases:\n\nLos objetos son instancias de clases con atributos y métodos.\n\nRelacionado: Finanzas Personales\n\nTags: #programacion"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Topic 2",
+      "description": "",
+      "count": 24,
+      "keywords": [
+        "apilar hábitos",
+        "sistema hábitos",
+        "hábitos basa",
+        "hábitos nuevos",
+        "hábitos",
+        "cambios producen",
+        "pequeños cambios",
+        "hábitos atómicos",
+        "existentes facilita",
+        "meta ahorro"
+      ],
+      "representative_docs": [
+        "Hábitos atómicos\nLos pequeños cambios producen resultados extraordinarios.\nEl sistema de hábitos se basa en: señal, rutina, recompensa.\nApilar hábitos nuevos sobre existentes facilita su adopción.\n\nRelacionado: Programacion Python\n\nTags: #productividad",
+        "Hábitos atómicos\nLos pequeños cambios producen resultados extraordinarios.\nEl sistema de hábitos se basa en: señal, rutina, recompensa.\nApilar hábitos nuevos sobre existentes facilita su adopción.\n\nRelacionado: Salud Bienestar\n\nTags: #productividad",
+        "Nota mixta 4\n\nPresupuesto 50/30/20\nLa regla 50/30/20 divide los ingresos:\n- 50% necesidades (vivienda, comida, transporte)\n- 30% deseos (ocio, hobbies)\n- 20% ahorro e inversión\n\n---\n\nHábitos atómicos\nLos pequeños cambios producen resultados extraordinarios.\nEl sistema de hábitos se basa en: señal, rutina, recompensa.\nApilar hábitos nuevos sobre existentes facilita su adopción."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Topic 3",
+      "description": "",
+      "count": 19,
+      "keywords": [
+        "calidad dormir",
+        "sueño calidad",
+        "higiene sueño",
+        "dormir horas",
+        "sueño incluye",
+        "sueño profundo",
+        "dormir",
+        "sueño",
+        "pantallas sueño",
+        "horas esencial"
+      ],
+      "representative_docs": [
+        "Sueño de calidad\nDormir 7-9 horas es esencial para la salud.\nLa higiene del sueño incluye horarios regulares y evitar pantallas.\nEl sueño profundo y REM tienen funciones diferentes.\n\nRelacionado: Machine Learning",
+        "Sueño de calidad\nDormir 7-9 horas es esencial para la salud.\nLa higiene del sueño incluye horarios regulares y evitar pantallas.\nEl sueño profundo y REM tienen funciones diferentes.\n\nRelacionado: Productividad",
+        "Nota mixta 3\n\nSueño de calidad\nDormir 7-9 horas es esencial para la salud.\nLa higiene del sueño incluye horarios regulares y evitar pantallas.\nEl sueño profundo y REM tienen funciones diferentes.\n\n---\n\nGestión del tiempo\nLa matriz de Eisenhower clasifica tareas por urgencia e importancia.\nUrgente+importante: hacer ahora. Importante+no urgente: planificar.\nUrgente+no importante: delegar. Ni urgente"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_07.md",
+      "title": "nota_finanzas_personales_07",
+      "primary_topic": 2,
+      "confidence": 0.9691094362339032,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_15.md",
+      "title": "nota_finanzas_personales_15",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_10.md",
+      "title": "nota_finanzas_personales_10",
+      "primary_topic": 2,
+      "confidence": 0.9657912587431696,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_12.md",
+      "title": "nota_finanzas_personales_12",
+      "primary_topic": 2,
+      "confidence": 0.3478215631599785,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_14.md",
+      "title": "nota_finanzas_personales_14",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_08.md",
+      "title": "nota_finanzas_personales_08",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_01.md",
+      "title": "nota_finanzas_personales_01",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_06.md",
+      "title": "nota_finanzas_personales_06",
+      "primary_topic": 2,
+      "confidence": 0.3729131392436836,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_04.md",
+      "title": "nota_finanzas_personales_04",
+      "primary_topic": 2,
+      "confidence": 0.3722268962901441,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_11.md",
+      "title": "nota_finanzas_personales_11",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_09.md",
+      "title": "nota_finanzas_personales_09",
+      "primary_topic": 2,
+      "confidence": 0.32665473678016405,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_03.md",
+      "title": "nota_finanzas_personales_03",
+      "primary_topic": 2,
+      "confidence": 0.3680093229379657,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_13.md",
+      "title": "nota_finanzas_personales_13",
+      "primary_topic": 2,
+      "confidence": 0.8169037876465356,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_05.md",
+      "title": "nota_finanzas_personales_05",
+      "primary_topic": 2,
+      "confidence": 0.9215152674661801,
+      "topics": []
+    },
+    {
+      "path": "Finanzas Personales/nota_finanzas_personales_02.md",
+      "title": "nota_finanzas_personales_02",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_14.md",
+      "title": "nota_productividad_14",
+      "primary_topic": 3,
+      "confidence": 0.9782303416056967,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_03.md",
+      "title": "nota_productividad_03",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_13.md",
+      "title": "nota_productividad_13",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_02.md",
+      "title": "nota_productividad_02",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_07.md",
+      "title": "nota_productividad_07",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_08.md",
+      "title": "nota_productividad_08",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_10.md",
+      "title": "nota_productividad_10",
+      "primary_topic": 2,
+      "confidence": 0.9221691506865572,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_09.md",
+      "title": "nota_productividad_09",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_12.md",
+      "title": "nota_productividad_12",
+      "primary_topic": 2,
+      "confidence": 0.795075833539232,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_11.md",
+      "title": "nota_productividad_11",
+      "primary_topic": 3,
+      "confidence": 0.9418578913912807,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_04.md",
+      "title": "nota_productividad_04",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_15.md",
+      "title": "nota_productividad_15",
+      "primary_topic": 3,
+      "confidence": 0.8254215066193331,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_06.md",
+      "title": "nota_productividad_06",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_01.md",
+      "title": "nota_productividad_01",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Productividad/nota_productividad_05.md",
+      "title": "nota_productividad_05",
+      "primary_topic": 3,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_03.md",
+      "title": "nota_machine_learning_03",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_14.md",
+      "title": "nota_machine_learning_14",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_11.md",
+      "title": "nota_machine_learning_11",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_08.md",
+      "title": "nota_machine_learning_08",
+      "primary_topic": 2,
+      "confidence": 0.7029555268308353,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_05.md",
+      "title": "nota_machine_learning_05",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_10.md",
+      "title": "nota_machine_learning_10",
+      "primary_topic": 2,
+      "confidence": 0.7841153740068499,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_09.md",
+      "title": "nota_machine_learning_09",
+      "primary_topic": 0,
+      "confidence": 0.6018713616395238,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_04.md",
+      "title": "nota_machine_learning_04",
+      "primary_topic": 2,
+      "confidence": 0.8807980833642135,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_02.md",
+      "title": "nota_machine_learning_02",
+      "primary_topic": 0,
+      "confidence": 0.4819596729854693,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_06.md",
+      "title": "nota_machine_learning_06",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_01.md",
+      "title": "nota_machine_learning_01",
+      "primary_topic": 0,
+      "confidence": 0.49439484465077055,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_12.md",
+      "title": "nota_machine_learning_12",
+      "primary_topic": 0,
+      "confidence": 0.5818673616764577,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_15.md",
+      "title": "nota_machine_learning_15",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_07.md",
+      "title": "nota_machine_learning_07",
+      "primary_topic": 2,
+      "confidence": 0.9221691506865572,
+      "topics": []
+    },
+    {
+      "path": "Machine Learning/nota_machine_learning_13.md",
+      "title": "nota_machine_learning_13",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_10.md",
+      "title": "nota_salud_bienestar_10",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_14.md",
+      "title": "nota_salud_bienestar_14",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_12.md",
+      "title": "nota_salud_bienestar_12",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_05.md",
+      "title": "nota_salud_bienestar_05",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_07.md",
+      "title": "nota_salud_bienestar_07",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_15.md",
+      "title": "nota_salud_bienestar_15",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_01.md",
+      "title": "nota_salud_bienestar_01",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_11.md",
+      "title": "nota_salud_bienestar_11",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_06.md",
+      "title": "nota_salud_bienestar_06",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_08.md",
+      "title": "nota_salud_bienestar_08",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_04.md",
+      "title": "nota_salud_bienestar_04",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_03.md",
+      "title": "nota_salud_bienestar_03",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_02.md",
+      "title": "nota_salud_bienestar_02",
+      "primary_topic": -1,
+      "confidence": 0.0,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_09.md",
+      "title": "nota_salud_bienestar_09",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Salud Bienestar/nota_salud_bienestar_13.md",
+      "title": "nota_salud_bienestar_13",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_01.md",
+      "title": "nota_programacion_python_01",
+      "primary_topic": 1,
+      "confidence": 0.9100771593978394,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_14.md",
+      "title": "nota_programacion_python_14",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_12.md",
+      "title": "nota_programacion_python_12",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_04.md",
+      "title": "nota_programacion_python_04",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_13.md",
+      "title": "nota_programacion_python_13",
+      "primary_topic": 1,
+      "confidence": 0.8371678344854472,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_08.md",
+      "title": "nota_programacion_python_08",
+      "primary_topic": 1,
+      "confidence": 0.8772791828016834,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_03.md",
+      "title": "nota_programacion_python_03",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_15.md",
+      "title": "nota_programacion_python_15",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_09.md",
+      "title": "nota_programacion_python_09",
+      "primary_topic": 1,
+      "confidence": 0.8926966264658774,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_06.md",
+      "title": "nota_programacion_python_06",
+      "primary_topic": 1,
+      "confidence": 0.8513397184526591,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_10.md",
+      "title": "nota_programacion_python_10",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_02.md",
+      "title": "nota_programacion_python_02",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_05.md",
+      "title": "nota_programacion_python_05",
+      "primary_topic": 1,
+      "confidence": 0.8492441088395571,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_11.md",
+      "title": "nota_programacion_python_11",
+      "primary_topic": 1,
+      "confidence": 0.9455194111891964,
+      "topics": []
+    },
+    {
+      "path": "Programacion Python/nota_programacion_python_07.md",
+      "title": "nota_programacion_python_07",
+      "primary_topic": 1,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Misceláneo/mixta_05.md",
+      "title": "mixta_05",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Misceláneo/mixta_02.md",
+      "title": "mixta_02",
+      "primary_topic": 0,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Misceláneo/mixta_04.md",
+      "title": "mixta_04",
+      "primary_topic": 2,
+      "confidence": 1.0,
+      "topics": []
+    },
+    {
+      "path": "Misceláneo/mixta_03.md",
+      "title": "mixta_03",
+      "primary_topic": 3,
+      "confidence": 0.5279561176788898,
+      "topics": []
+    },
+    {
+      "path": "Misceláneo/mixta_01.md",
+      "title": "mixta_01",
+      "primary_topic": 3,
+      "confidence": 0.9640500471056104,
+      "topics": []
+    }
+  ]
+}

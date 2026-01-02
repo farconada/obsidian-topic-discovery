@@ -1,0 +1,133 @@
+# =============================================================================
+# Topic Discovery Configuration
+# =============================================================================
+# Copy this file and customize for your vault
+
+# -----------------------------------------------------------------------------
+# Vault Settings
+# -----------------------------------------------------------------------------
+vault:
+  path: "/path/to/your/obsidian/vault"  # Path to your Obsidian vault
+  file_pattern: "**/*.md"               # Glob pattern for markdown files
+  exclude_patterns:                     # Patterns to exclude
+    - ".obsidian/**"
+    - ".trash/**"
+    - "templates/**"
+
+# -----------------------------------------------------------------------------
+# Embedding Model
+# -----------------------------------------------------------------------------
+# Recommended models (higher dimensions = better quality, slower):
+#   - intfloat/multilingual-e5-large      (1024 dims, best quality)
+#   - BAAI/bge-m3                          (1024 dims, very good)
+#   - sentence-transformers/paraphrase-multilingual-mpnet-base-v2 (768 dims)
+#   - sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (384 dims, fastest)
+embedding:
+  model: "intfloat/multilingual-e5-large"
+  batch_size: 32                        # Reduce if GPU OOM
+  device: "cuda"                        # "cuda" or "cpu"
+  # For E5 models, prepend this to queries (leave empty for other models)
+  query_prefix: "query: "
+
+# -----------------------------------------------------------------------------
+# Topic Modeling Parameters
+# -----------------------------------------------------------------------------
+topics:
+  max_topics: 10                        # Maximum number of topics to discover
+  min_topic_size: 30                    # Minimum documents per topic (~1% of corpus)
+  max_topics_per_doc: 3                 # Maximum topics assigned per document
+  min_similarity: 0.3                   # Minimum similarity threshold for assignment
+
+# UMAP dimensionality reduction
+umap:
+  n_neighbors: 15                       # Higher = more global structure
+  n_components: 10                      # Target dimensions
+  min_dist: 0.0                         # Lower = tighter clusters
+  metric: "cosine"
+
+# HDBSCAN clustering
+hdbscan:
+  min_cluster_size: 30                  # Minimum cluster size
+  min_samples: 10                       # Core point threshold
+  cluster_selection_method: "eom"       # "eom" or "leaf"
+
+# -----------------------------------------------------------------------------
+# Seed Topics (Optional)
+# -----------------------------------------------------------------------------
+# Define known topics to guide the discovery process.
+# Documents matching these will be assigned to the seed topic.
+# Format: list of lists, where each inner list contains keywords for a topic.
+seed_topics:
+  - ["python", "programación", "código", "función", "clase", "módulo"]
+  - ["machine learning", "modelo", "entrenamiento", "red neuronal", "deep learning"]
+  - ["productividad", "GTD", "tareas", "organización", "hábitos"]
+  # Add more seed topics as needed...
+
+# Set to true to use zero-shot classification with seed topics
+# This forces documents to match seed topics first
+use_zeroshot: false
+
+# -----------------------------------------------------------------------------
+# LLM for Topic Naming (OpenRouter)
+# -----------------------------------------------------------------------------
+llm:
+  enabled: true                         # Set to false to use c-TF-IDF naming only
+  provider: "openrouter"
+  api_key: "${OPENROUTER_API_KEY}"      # Set via environment variable
+  base_url: "https://openrouter.ai/api/v1"
+  
+  # Recommended models (cost per 1M tokens):
+  #   - mistralai/mistral-7b-instruct     ($0.06 input, $0.06 output) - cheapest
+  #   - meta-llama/llama-3.1-8b-instruct  ($0.06 input, $0.06 output)
+  #   - google/gemma-2-9b-it              ($0.08 input, $0.08 output)
+  #   - anthropic/claude-3-haiku          ($0.25 input, $1.25 output) - best quality
+  #   - openai/gpt-4o-mini                ($0.15 input, $0.60 output)
+  model: "anthropic/claude-3-haiku"
+  
+  # Number of representative documents to send to LLM per topic
+  docs_per_topic: 5
+  
+  # Custom prompt template (optional)
+  # Available variables: {docs}, {keywords}, {language}
+  prompt_template: |
+    Analiza los siguientes documentos representativos de un tema y las palabras clave asociadas.
+    
+    Documentos:
+    {docs}
+    
+    Palabras clave: {keywords}
+    
+    Genera:
+    1. Un nombre corto para el tema (2-4 palabras, específico, no genérico)
+    2. Una descripción de una línea
+    
+    Responde en formato:
+    NOMBRE: [nombre del tema]
+    DESCRIPCIÓN: [descripción breve]
+
+# -----------------------------------------------------------------------------
+# Output Settings
+# -----------------------------------------------------------------------------
+output:
+  directory: "./output"                 # Output directory
+  
+  # What to generate
+  save_embeddings: true                 # Save embeddings for reuse
+  save_model: true                      # Save BERTopic model
+  generate_visualizations: true         # Generate HTML visualizations
+  update_frontmatter: false             # Update note frontmatter with topics
+  
+  # Visualization settings
+  visualizations:
+    - "topics"                          # Intertopic distance map
+    - "hierarchy"                       # Topic hierarchy dendrogram
+    - "barchart"                        # Top words per topic
+    - "documents"                       # Document embeddings 2D
+    - "heatmap"                         # Topic similarity matrix
+
+# -----------------------------------------------------------------------------
+# Language Settings
+# -----------------------------------------------------------------------------
+language:
+  primary: "es"                         # Primary language (es, en, etc.)
+  stopwords: "spanish"                  # Stopwords language for c-TF-IDF
