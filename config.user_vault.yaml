@@ -1,0 +1,146 @@
+# =============================================================================
+# Configuración Optimizada para tu Vault
+# =============================================================================
+# Basada en tus estadísticas:
+# - 2,974 notas
+# - 5.56M tokens totales
+# - 93.8% español
+# - RTX 3090 disponible
+
+# -----------------------------------------------------------------------------
+# Vault Settings
+# -----------------------------------------------------------------------------
+vault:
+  path: "/ruta/completa/a/tu/vault/obsidian"  # CAMBIAR ESTO
+  file_pattern: "**/*.md"
+  exclude_patterns:
+    - ".obsidian/**"
+    - ".trash/**"
+    - "templates/**"
+
+# -----------------------------------------------------------------------------
+# Embedding Model - ALTA CALIDAD
+# -----------------------------------------------------------------------------
+# intfloat/multilingual-e5-large: 1024 dims, excelente para español
+# Tiempo estimado en RTX 3090: ~30-60 segundos para 3000 notas
+embedding:
+  model: "intfloat/multilingual-e5-large"
+  batch_size: 32  # Reduce a 16 si hay OOM
+  device: "cuda"
+  query_prefix: "query: "  # Requerido para modelos E5
+
+# -----------------------------------------------------------------------------
+# Topic Modeling - PARÁMETROS OPTIMIZADOS
+# -----------------------------------------------------------------------------
+topics:
+  max_topics: 10  # Número máximo de temas a descubrir
+  min_topic_size: 30  # ~1% de tu corpus (2974 × 0.01 = 30)
+  max_topics_per_doc: 3  # Máximo de temas por nota
+  min_similarity: 0.3  # Umbral mínimo para asignar tag
+
+# UMAP - Reduce dimensiones preservando estructura
+umap:
+  n_neighbors: 15  # Balance entre estructura local y global
+  n_components: 10  # Dimensiones reducidas (input para HDBSCAN)
+  min_dist: 0.0  # Clusters más compactos
+  metric: "cosine"  # Apropiado para embeddings
+
+# HDBSCAN - Clustering jerárquico basado en densidad
+hdbscan:
+  min_cluster_size: 30  # ~1% del corpus
+  min_samples: 10  # Robustez contra outliers
+  cluster_selection_method: "eom"  # Excess of mass (más stable)
+
+# -----------------------------------------------------------------------------
+# Seed Topics - EJEMPLOS PARA ADAPTAR
+# -----------------------------------------------------------------------------
+# Define aquí los temas que SABES que tienes en tu vault.
+# Estos guiarán el descubrimiento sin limitarlo.
+
+seed_topics:
+  # Ejemplo: Si tomas notas de programación
+  - ["python", "programación", "código", "función", "clase", "desarrollo"]
+  
+  # Ejemplo: Si tienes notas académicas/investigación
+  - ["investigación", "papers", "estudios", "análisis", "datos"]
+  
+  # Ejemplo: Si tienes notas de productividad
+  - ["productividad", "GTD", "tareas", "organización", "hábitos"]
+  
+  # Ejemplo: Si tienes notas de machine learning
+  - ["machine learning", "modelo", "entrenamiento", "red neuronal", "transformers"]
+  
+  # Ejemplo: Si tienes notas personales/diario
+  - ["personal", "reflexión", "diario", "pensamientos"]
+  
+  # AÑADE/ELIMINA según tu vault...
+
+# false = usa seed topics como guía, permite temas adicionales (RECOMENDADO)
+# true = clasifica primero en seed topics, luego crea clusters residuales
+use_zeroshot: false
+
+# -----------------------------------------------------------------------------
+# LLM para Nombrado de Temas - CONFIGURACIÓN RECOMENDADA
+# -----------------------------------------------------------------------------
+llm:
+  enabled: true
+  provider: "openrouter"
+  api_key: "${OPENROUTER_API_KEY}"  # export OPENROUTER_API_KEY="sk-or-v1-..."
+  base_url: "https://openrouter.ai/api/v1"
+  
+  # Claude 3 Haiku: Mejor balance calidad/precio para español
+  # Coste estimado: ~$0.003 para 10 temas
+  model: "anthropic/claude-3-haiku"
+  
+  # Número de documentos representativos a enviar al LLM por tema
+  docs_per_topic: 5
+  
+  # Prompt personalizado (opcional, usar el default está bien)
+  prompt_template: |
+    Analiza estos documentos representativos de un tema de un vault personal de Obsidian:
+    
+    Documentos:
+    {docs}
+    
+    Palabras clave detectadas: {keywords}
+    
+    Genera un nombre descriptivo y conciso para este tema:
+    1. NOMBRE: 2-4 palabras, específico y distintivo (no genérico como "Notas varias")
+    2. DESCRIPCIÓN: Una frase que capture la esencia del tema
+    
+    Responde en formato:
+    NOMBRE: [nombre del tema]
+    DESCRIPCIÓN: [descripción breve]
+
+# -----------------------------------------------------------------------------
+# Output - QUÉ GENERAR
+# -----------------------------------------------------------------------------
+output:
+  directory: "./output"
+  
+  # Guardar embeddings para reutilizar (recomendado)
+  save_embeddings: true
+  
+  # Guardar modelo BERTopic completo
+  save_model: true
+  
+  # Generar visualizaciones HTML interactivas
+  generate_visualizations: true
+  
+  # [FUTURO] Actualizar frontmatter de las notas con los temas descubiertos
+  update_frontmatter: false  # Por ahora false, se implementará luego
+  
+  # Visualizaciones a generar
+  visualizations:
+    - "topics"      # Mapa 2D de distancia entre temas
+    - "hierarchy"   # Dendrograma jerárquico
+    - "barchart"    # Top palabras por tema
+    - "documents"   # Documentos en espacio 2D coloreados por tema
+    - "heatmap"     # Matriz de similitud entre temas
+
+# -----------------------------------------------------------------------------
+# Language
+# -----------------------------------------------------------------------------
+language:
+  primary: "es"  # Idioma principal de tu vault
+  stopwords: "spanish"  # Palabras vacías a ignorar

@@ -1,0 +1,335 @@
+{
+  "topic_representations": {
+    "-1": [
+      [
+        "meditaci\u00f3n mindfulness",
+        0.7950859665870667
+      ],
+      [
+        "mindfulness meditaci\u00f3n",
+        0.7875958681106567
+      ],
+      [
+        "meditaci\u00f3n reduce",
+        0.782734751701355
+      ],
+      [
+        "personales meditaci\u00f3n",
+        0.7369012236595154
+      ],
+      [
+        "learning meditaci\u00f3n",
+        0.7291285395622253
+      ],
+      [
+        "mindfulness",
+        0.7112618684768677
+      ],
+      [
+        "meditaci\u00f3n",
+        0.7106980681419373
+      ],
+      [
+        "reduce estr\u00e9s",
+        0.5526993274688721
+      ],
+      [
+        "mejora \u00e1nimo",
+        0.5303593873977661
+      ],
+      [
+        "estr\u00e9s mejora",
+        0.5236655473709106
+      ]
+    ],
+    "0": [
+      [
+        "lineal regresi\u00f3n",
+        0.7194280028343201
+      ],
+      [
+        "regresi\u00f3n lineal",
+        0.7146285772323608
+      ],
+      [
+        "lineal modela",
+        0.6205116510391235
+      ],
+      [
+        "complejos regresi\u00f3n",
+        0.6013275980949402
+      ],
+      [
+        "regresi\u00f3n",
+        0.5700130462646484
+      ],
+      [
+        "lineal",
+        0.4978439211845398
+      ],
+      [
+        "relaci\u00f3n variables",
+        0.4485483169555664
+      ],
+      [
+        "variables mx",
+        0.4418525993824005
+      ],
+      [
+        "algoritmos m\u00e1s",
+        0.4093691110610962
+      ],
+      [
+        "muchos algoritmos",
+        0.3982906639575958
+      ]
+    ],
+    "1": [
+      [
+        "objetos python",
+        0.7610892653465271
+      ],
+      [
+        "clases objetos",
+        0.7099643349647522
+      ],
+      [
+        "objetos programaci\u00f3n",
+        0.6745206713676453
+      ],
+      [
+        "objetos instancias",
+        0.5699061751365662
+      ],
+      [
+        "clases atributos",
+        0.5475644469261169
+      ],
+      [
+        "atributos m\u00e9todos",
+        0.5070028305053711
+      ],
+      [
+        "objetos",
+        0.4952101409435272
+      ],
+      [
+        "funciones python",
+        0.49065902829170227
+      ],
+      [
+        "python funciones",
+        0.4746645987033844
+      ],
+      [
+        "orientada objetos",
+        0.44933098554611206
+      ]
+    ],
+    "2": [
+      [
+        "apilar h\u00e1bitos",
+        0.6674999594688416
+      ],
+      [
+        "sistema h\u00e1bitos",
+        0.6554974317550659
+      ],
+      [
+        "h\u00e1bitos basa",
+        0.6421553492546082
+      ],
+      [
+        "h\u00e1bitos nuevos",
+        0.6390398144721985
+      ],
+      [
+        "h\u00e1bitos",
+        0.6027059555053711
+      ],
+      [
+        "cambios producen",
+        0.5254875421524048
+      ],
+      [
+        "peque\u00f1os cambios",
+        0.5060021281242371
+      ],
+      [
+        "h\u00e1bitos at\u00f3micos",
+        0.49212417006492615
+      ],
+      [
+        "existentes facilita",
+        0.46498990058898926
+      ],
+      [
+        "meta ahorro",
+        0.45384854078292847
+      ]
+    ],
+    "3": [
+      [
+        "calidad dormir",
+        0.8430922031402588
+      ],
+      [
+        "sue\u00f1o calidad",
+        0.8377860188484192
+      ],
+      [
+        "higiene sue\u00f1o",
+        0.8344298601150513
+      ],
+      [
+        "dormir horas",
+        0.7742077112197876
+      ],
+      [
+        "sue\u00f1o incluye",
+        0.7452312111854553
+      ],
+      [
+        "sue\u00f1o profundo",
+        0.7079585194587708
+      ],
+      [
+        "dormir",
+        0.6803638935089111
+      ],
+      [
+        "sue\u00f1o",
+        0.6488274335861206
+      ],
+      [
+        "pantallas sue\u00f1o",
+        0.6376038789749146
+      ],
+      [
+        "horas esencial",
+        0.5369388461112976
+      ]
+    ]
+  },
+  "topics": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    3,
+    -1,
+    3,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    3,
+    -1,
+    -1,
+    -1,
+    -1,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    0,
+    2,
+    3,
+    3
+  ],
+  "topic_sizes": {
+    "2": 24,
+    "3": 19,
+    "0": 12,
+    "-1": 10,
+    "1": 15
+  },
+  "topic_mapper": [
+    [
+      -1,
+      -1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "topic_labels": {
+    "-1": "-1_meditaci\u00f3n mindfulness_mindfulness meditaci\u00f3n_meditaci\u00f3n reduce_personales meditaci\u00f3n",
+    "0": "0_lineal regresi\u00f3n_regresi\u00f3n lineal_lineal modela_complejos regresi\u00f3n",
+    "1": "1_objetos python_clases objetos_objetos programaci\u00f3n_objetos instancias",
+    "2": "2_apilar h\u00e1bitos_sistema h\u00e1bitos_h\u00e1bitos basa_h\u00e1bitos nuevos",
+    "3": "3_calidad dormir_sue\u00f1o calidad_higiene sue\u00f1o_dormir horas"
+  },
+  "custom_labels": null,
+  "_outliers": 1,
+  "topic_aspects": {}
+}
